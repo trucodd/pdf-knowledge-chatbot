@@ -1,0 +1,21 @@
+# Env
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Vector DB (generated data)
+chroma_db/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log

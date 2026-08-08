@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Docker
+docker-compose.override.yml
